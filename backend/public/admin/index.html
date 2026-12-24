@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Dorjehandicraft</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/css/variables.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages/admin.css">
+
+  <script src="/js/admin.js" defer></script>
+</head>
+<body>
+
+  <div class="admin-container">
+    <header class="admin-header">
+      <h1>Admin Dashboard</h1>
+      <div style="font-size: 14px; color: var(--text-muted-dark);">
+        Logged in as <strong id="admin-username" style="color: var(--gold-pale);">...</strong> 
+        &nbsp;|&nbsp; 
+        <button id="logout-btn" class="text-link" style="border:none; background:none; cursor:pointer;">Logout</button>
+      </div>
+    </header>
+
+    <div class="admin-tabs">
+      <button class="tab-btn active" data-target="tab-enquiries">
+        Enquiries <span id="badge-new-count" class="badge badge-new" style="display:none; margin-left:6px;">0</span>
+      </button>
+      <button class="tab-btn" data-target="tab-products">Manage Sculptures</button>
+    </div>
+
+    <!-- Enquiries Tab -->
+    <div id="tab-enquiries" class="tab-pane active">
+      <div class="admin-form-panel" style="padding: 0; background: transparent; border: none;">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th width="10%">Status</th>
+              <th width="12%">Date</th>
+              <th width="20%">Customer</th>
+              <th width="20%">Product</th>
+              <th width="25%">Message</th>
+              <th width="13%">Action</th>
+            </tr>
+          </thead>
+          <tbody id="enquiries-tbody">
+            <tr><td colspan="6" style="text-align:center; padding: 40px;"><span class="spinner"></span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Products Tab -->
+    <div id="tab-products" class="tab-pane">
+      <div class="admin-form-panel">
+        <h2 id="form-title">Add New Sculpture</h2>
+        <form id="product-form">
+          <input type="hidden" id="product_id" name="id">
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label>Name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label>Category</label>
+              <select id="category" name="category" required>
+                <option value="Buddha">Buddha</option>
+                <option value="Tara">Tara</option>
+                <option value="Deities">Deities</option>
+                <option value="Others">Others</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Price (NPR)</label>
+              <input type="number" id="price" name="price" step="0.01" required>
+            </div>
+            <div class="form-group">
+              <label>Image URL Path</label>
+              <input type="text" id="image" name="image" placeholder="images/filename.jpg" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Description</label>
+            <textarea id="description" name="description" required style="min-height: 80px;"></textarea>
+          </div>
+
+          <div class="checkbox-group">
+            <input type="checkbox" id="featured" name="featured" value="1">
+            <label for="featured">Feature on homepage</label>
+          </div>
+
+          <button type="submit" class="btn-solid">Save Sculpture</button>
+          <button type="button" id="cancel-edit" class="btn-outline" style="display:none; margin-left: 10px;">Cancel Edit</button>
+        </form>
+      </div>
+
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th width="80px">Image</th>
+            <th>Name &amp; Slug</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th>Status</th>
+            <th width="140px">Actions</th>
+          </tr>
+        </thead>
+        <tbody id="products-tbody">
+          <tr><td colspan="6" style="text-align:center; padding: 40px;"><span class="spinner"></span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+</body>
+</html>

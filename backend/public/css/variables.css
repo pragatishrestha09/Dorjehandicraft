@@ -1,0 +1,54 @@
+/* ================================================================
+   Dorjehandicraft — Design System Variables
+   Shared across all pages via <link rel="stylesheet" href="/css/variables.css">
+   ================================================================ */
+
+:root {
+  /* Colour palette — Himalayan artisan aesthetic */
+  --ink:              #17110c;
+  --ink-soft:         #241b13;
+  --maroon:           #5a1a1f;
+  --maroon-deep:      #450f14;
+  --gold:             #b8892b;
+  --gold-bright:      #d9b45f;
+  --gold-pale:        #e8d9b0;
+  --parchment:        #efe6d3;
+  --parchment-dim:    #e3d6b8;
+  --turquoise:        #2f6259;
+  --coral:            #9c3b2e;
+
+  /* Semantic text colours */
+  --text-on-parch:    #2a2018;
+  --text-muted-parch: #5c4f3d;
+  --text-on-dark:     #e9dfc9;
+  --text-muted-dark:  #b7a888;
+
+  /* Typography */
+  --serif:    'Spectral', Georgia, serif;
+  --display:  'Cinzel', Georgia, serif;
+
+  /* Spacing scale */
+  --space-xs:  8px;
+  --space-sm:  16px;
+  --space-md:  24px;
+  --space-lg:  40px;
+  --space-xl:  64px;
+  --space-2xl: 100px;
+
+  /* Layout */
+  --max-width: 1220px;
+  --gutter:    40px;
+
+  /* Border radius (minimal — suits the aesthetic) */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+
+  /* Transitions */
+  --transition-fast:   0.2s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow:   0.5s ease;
+
+  /* Shadows */
+  --shadow-card:    0 4px 24px rgba(23, 17, 12, 0.35);
+  --shadow-nav:     0 2px 12px rgba(23, 17, 12, 0.5);
+}

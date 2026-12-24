@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Collection | Dorjehandicraft</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/css/variables.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages/sculptures.css">
+
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/sculptures.js" defer></script>
+</head>
+<body>
+
+  <header class="site-nav">
+    <div class="wrap nav-row">
+      <a href="/index.html" class="brand">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--gold-bright)" stroke-width="1.5">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <div class="brand-text">
+          <div class="name">Dorjehandicraft</div>
+          <div class="tagline">Himalayan Sacred Arts</div>
+        </div>
+      </a>
+      
+      <button class="nav-toggle">&#9776;</button>
+      
+      <nav class="links">
+        <a href="/index.html">Home</a>
+        <a href="/sculptures.html" class="active">The Collection</a>
+        <a href="/index.html#story">Our Heritage</a>
+        <a href="/index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-content">
+        <h1>The Collection</h1>
+        <p>Explore our curated selection of hand-crafted deities. Each piece is a unique manifestation of divine energy, cast in copper or bronze by the master artisans of Patan.</p>
+      </div>
+    </section>
+
+    <section class="collection">
+      <div class="wrap">
+        
+        <div class="filters">
+          <button class="filter-btn active">All</button>
+          <button class="filter-btn">Buddha</button>
+          <button class="filter-btn">Tara</button>
+          <button class="filter-btn">Deities</button>
+          <button class="filter-btn">Others</button>
+        </div>
+
+        <div class="products-grid" id="products-grid">
+          <!-- Populated dynamically via JS -->
+          <div class="no-products">Loading sculptures... <span class="spinner"></span></div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap">
+        <h2>Cannot Find What You Are Looking For?</h2>
+        <p>Many of our most intricate works are commissioned directly. If you seek a specific deity, mudra, or size, please reach out to us.</p>
+        <a href="/index.html#contact" class="cta-btn">Contact Us for a Commission</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div class="brand">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--gold-bright)" stroke-width="1.5">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <div class="brand-text">
+          <div class="name">Dorjehandicraft</div>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <a href="/sculptures.html">Collection</a>
+        <a href="/admin/login.html">Admin</a>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="copyright">&copy; 2026 Dorjehandicraft. All rights reserved.</div>
+    </div>
+  </footer>
+
+</body>
+</html>

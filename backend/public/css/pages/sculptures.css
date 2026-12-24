@@ -1,0 +1,120 @@
+/* ================================================================
+   Dorjehandicraft — Sculptures Collection Page Styles
+   ================================================================ */
+
+/* --- Page Hero ------------------------------------------------- */
+.page-hero {
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 20px;
+  background:
+    linear-gradient(
+      rgba(23, 17, 12, 0.82),
+      rgba(69, 15, 20, 0.88)
+    ),
+    url("../../images/sculptures-banner.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.page-hero-content {
+  max-width: 800px;
+}
+
+.page-hero h1 {
+  font-family: var(--display);
+  font-size: clamp(40px, 6vw, 72px);
+  font-weight: 500;
+  color: var(--gold-pale);
+  margin-bottom: 22px;
+}
+
+.page-hero p {
+  max-width: 650px;
+  margin: auto;
+  font-size: 18px;
+  line-height: 1.8;
+  color: var(--parchment-dim);
+}
+
+@media (max-width: 600px) {
+  .page-hero {
+    min-height: 380px;
+  }
+}
+
+/* --- Collection Section ---------------------------------------- */
+.collection {
+  padding: 90px 7%;
+  background: var(--ink-soft);
+}
+
+/* --- Products Grid --------------------------------------------- */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+
+@media (max-width: 900px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+  .product-image {
+    height: 350px;
+  }
+}
+
+/* --- Call to Action Section ------------------------------------ */
+.cta {
+  padding: 100px 20px;
+  text-align: center;
+  background: linear-gradient(rgba(69, 15, 20, 0.92), rgba(69, 15, 20, 0.92));
+}
+
+.cta h2 {
+  font-family: var(--display);
+  color: var(--gold-pale);
+  font-size: 38px;
+  margin-bottom: 18px;
+}
+
+.cta p {
+  color: var(--parchment-dim);
+  max-width: 600px;
+  margin: 0 auto 30px;
+  line-height: 1.8;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border: 1px solid var(--gold);
+  color: var(--gold-pale);
+  letter-spacing: 1.5px;
+  transition: var(--transition-normal);
+}
+
+.cta-btn:hover {
+  background: var(--gold);
+  color: var(--ink);
+}
+
+/* --- Empty State ----------------------------------------------- */
+.no-products {
+  text-align: center;
+  grid-column: 1 / -1;
+  padding: 60px 20px;
+  color: var(--parchment-dim);
+  font-style: italic;
+  font-size: 16px;
+}

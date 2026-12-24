@@ -1,2 +1,14 @@
 .DS_Store
 Website/
+node_modules/
+fix_comments.js
+fix_jsx.js
+port_ui.js
+package-lock.json
+.vite
+.vscode
+package.json
+.env
+.env.local
+.env.production
+.env.development

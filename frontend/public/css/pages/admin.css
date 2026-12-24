@@ -1,0 +1,170 @@
+/* ================================================================
+   Dorjehandicraft — Admin Dashboard Styles
+   ================================================================ */
+
+.admin-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(216, 180, 95, 0.2);
+}
+
+.admin-header h1 {
+  font-family: var(--display);
+  color: var(--gold-bright);
+  font-size: 28px;
+  margin: 0;
+}
+
+/* Tabs */
+.admin-tabs {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.tab-btn {
+  background: transparent;
+  border: 1px solid rgba(216, 180, 95, 0.4);
+  color: var(--parchment-dim);
+  padding: 10px 20px;
+  font-family: var(--serif);
+  font-size: 14px;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.tab-btn:hover,
+.tab-btn.active {
+  background: var(--maroon);
+  border-color: var(--gold);
+  color: var(--gold-pale);
+}
+
+.tab-pane {
+  display: none;
+}
+.tab-pane.active {
+  display: block;
+}
+
+/* Forms (Product Add/Edit) */
+.admin-form-panel {
+  background: var(--ink-soft);
+  padding: 30px;
+  border: 1px solid rgba(216, 180, 95, 0.2);
+  margin-bottom: 40px;
+}
+.admin-form-panel h2 {
+  font-family: var(--display);
+  color: var(--gold-pale);
+  font-size: 22px;
+  margin: 0 0 24px;
+}
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+.form-row .form-group {
+  flex: 1;
+}
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.checkbox-group input {
+  width: auto;
+  margin: 0;
+}
+.checkbox-group label {
+  margin: 0;
+  text-transform: none;
+  font-size: 15px;
+  color: var(--parchment);
+}
+
+/* Products Table */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--ink-soft);
+  border: 1px solid rgba(216, 180, 95, 0.2);
+}
+.data-table th,
+.data-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid rgba(216, 180, 95, 0.1);
+  font-size: 14px;
+}
+.data-table th {
+  font-family: var(--display);
+  color: var(--gold-pale);
+  font-weight: 500;
+  background: rgba(23, 17, 12, 0.5);
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+.data-table tr:hover {
+  background: rgba(184, 137, 43, 0.05);
+}
+.data-table img.thumb {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border: 1px solid rgba(216, 180, 95, 0.2);
+}
+.actions-cell {
+  white-space: nowrap;
+}
+.actions-cell button {
+  padding: 6px 10px;
+  font-size: 12px;
+  margin-right: 5px;
+}
+
+/* Enquiries Table */
+.enquiry-row.unread {
+  background: rgba(47, 98, 89, 0.1);
+  border-left: 3px solid var(--turquoise);
+}
+.enquiry-msg {
+  max-width: 250px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Login Page specific */
+.login-container {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.login-box {
+  background: var(--ink-soft);
+  padding: 40px;
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid rgba(216, 180, 95, 0.3);
+  box-shadow: var(--shadow-card);
+}
+.login-box h1 {
+  font-family: var(--display);
+  color: var(--gold-pale);
+  font-size: 24px;
+  margin: 0 0 30px;
+  text-align: center;
+}

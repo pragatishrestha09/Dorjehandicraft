@@ -1,0 +1,215 @@
+/* ================================================================
+   Dorjehandicraft — Base Styles
+   Reset, global typography, layout utilities
+   ================================================================ */
+
+/* --- Reset ---------------------------------------------------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--serif);
+  background: var(--parchment);
+  color: var(--text-on-parch);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul, ol { list-style: none; margin: 0; padding: 0; }
+
+/* --- Layout ---------------------------------------------------- */
+
+.wrap {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+@media (max-width: 640px) {
+  .wrap { padding: 0 22px; }
+}
+
+/* --- Lotus petal divider motif --------------------------------- */
+
+.petal-divider { width: 100%; height: 22px; overflow: hidden; }
+.petal-divider svg { display: block; width: 100%; height: 100%; }
+.petal-divider.on-dark  path { stroke: var(--gold); }
+.petal-divider.on-parch path { stroke: var(--maroon); }
+
+/* --- Header / Navigation --------------------------------------- */
+
+header.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  background: var(--ink);
+  padding: 22px 0;
+  border-bottom: 1px solid rgba(184, 137, 43, 0.25);
+  box-shadow: var(--shadow-nav);
+}
+
+.nav-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* Brand */
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand svg { flex-shrink: 0; }
+.brand-text .name {
+  font-family: var(--display);
+  font-size: 17px;
+  letter-spacing: 0.03em;
+  color: var(--gold-pale);
+  line-height: 1.2;
+}
+.brand-text .tagline {
+  font-size: 11px;
+  color: var(--text-muted-dark);
+  font-style: italic;
+  letter-spacing: 0.02em;
+}
+
+/* Nav links */
+nav.links { display: flex; gap: 34px; }
+nav.links a {
+  font-size: 14.5px;
+  color: var(--text-on-dark);
+  padding-bottom: 4px;
+  border-bottom: 1px solid transparent;
+  transition: border-color var(--transition-fast), color var(--transition-fast);
+}
+nav.links a:hover,
+nav.links a.active {
+  border-color: var(--gold);
+  color: var(--gold-bright);
+}
+
+/* Mobile hamburger */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--gold-pale);
+  font-size: 26px;
+  cursor: pointer;
+  padding: 4px;
+  line-height: 1;
+}
+
+@media (max-width: 860px) {
+  nav.links { display: none; }
+  .nav-toggle { display: block; }
+
+  nav.links.open {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--ink);
+    border-top: 1px solid rgba(184, 137, 43, 0.2);
+    padding: 12px 0 20px;
+    z-index: 199;
+  }
+  nav.links.open a {
+    padding: 14px var(--gutter);
+    border-bottom: none;
+    border-left: 3px solid transparent;
+    transition: border-color var(--transition-fast), color var(--transition-fast), background var(--transition-fast);
+  }
+  nav.links.open a:hover {
+    border-left-color: var(--gold);
+    background: rgba(184, 137, 43, 0.06);
+    color: var(--gold-bright);
+  }
+}
+
+/* --- Footer ---------------------------------------------------- */
+
+footer.site-footer {
+  background: var(--ink);
+  padding: 36px 0 30px;
+  border-top: 1px solid rgba(184, 137, 43, 0.15);
+}
+
+.footer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.footer-row .brand-text .name { font-size: 14.5px; }
+
+.footer-links {
+  display: flex;
+  gap: 22px;
+  font-size: 13px;
+  color: var(--text-muted-dark);
+}
+
+.footer-links a:hover { color: var(--gold-bright); }
+
+.copyright {
+  font-size: 12px;
+  color: var(--text-muted-dark);
+  margin-top: 18px;
+}
+
+/* --- Utility classes ------------------------------------------- */
+
+.eyebrow {
+  color: var(--gold-bright);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 12px;
+  margin-bottom: 16px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+.section-heading h2 {
+  font-family: var(--display);
+  font-size: 36px;
+  color: var(--gold-pale);
+  font-weight: 500;
+}
+.section-heading p {
+  margin-top: 12px;
+  color: var(--parchment-dim);
+}
+
+/* Screen reader only */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
